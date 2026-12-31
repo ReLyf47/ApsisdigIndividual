@@ -1,0 +1,14 @@
+Subprocess had a non-zero exit.
+Last 10 line(s):
+Finding duplicate cells in `\mul_serial'.
+Removed a total of 0 cells.
+
+106. Executing OPT_DFF pass (perform DFF optimizations).
+
+107. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \mul_serial..
+
+108. Executing ABC pass (technology mapping using ABC).
+ERROR: mkdtemp failed for '/tmp/yosys-abc-z0hag2': No space left on device [Error 28]
+
+Full log file: 'runs/clean5/06-yosys-synthesis/yosys-synthesis.log'

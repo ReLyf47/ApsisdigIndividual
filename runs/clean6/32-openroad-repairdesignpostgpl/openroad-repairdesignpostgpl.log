@@ -1,0 +1,130 @@
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/relyf/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading OpenROAD database at '/home/relyf/Apsisdig/runs/clean6/28-openroad-globalplacement/mul_serial.odb'…
+Reading design constraints file at '/home/relyf/Apsisdig/asic.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO RSZ-0027] Inserted 27 sky130_fd_sc_hd__clkdlybuf4s25_1 input buffers.
+[INFO RSZ-0028] Inserted 26 sky130_fd_sc_hd__clkdlybuf4s25_1 output buffers.
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       579
+       10 |     +0.0% |       0 |       0 |             0 |       569
+       20 |     +0.0% |       0 |       0 |             0 |       559
+       30 |     +0.0% |       0 |       0 |             0 |       549
+       40 |     +0.0% |       0 |       0 |             0 |       539
+       50 |     +0.0% |       0 |       0 |             0 |       529
+       60 |     +0.0% |       0 |       0 |             0 |       519
+       70 |     +0.0% |       0 |       0 |             0 |       509
+       80 |     +0.0% |       0 |       0 |             0 |       499
+       90 |     +0.0% |       0 |       0 |             0 |       489
+      100 |     +0.0% |       0 |       0 |             0 |       479
+      110 |     +0.0% |       0 |       0 |             0 |       469
+      120 |     +0.0% |       0 |       0 |             0 |       459
+      130 |     +0.0% |       0 |       0 |             0 |       449
+      140 |     +0.0% |       0 |       0 |             0 |       439
+      150 |     +0.0% |       0 |       0 |             0 |       429
+      160 |     +0.0% |       0 |       0 |             0 |       419
+      170 |     +0.0% |       0 |       0 |             0 |       409
+      180 |     +0.0% |       0 |       0 |             0 |       399
+      190 |     +0.0% |       0 |       0 |             0 |       389
+      200 |     +0.0% |       0 |       0 |             0 |       379
+      210 |     +0.0% |       0 |       0 |             0 |       369
+      220 |     +0.0% |       0 |       0 |             0 |       359
+      230 |     +0.0% |       0 |       0 |             0 |       349
+      240 |     +0.0% |       0 |       0 |             0 |       339
+      250 |     +0.0% |       0 |       0 |             0 |       329
+      260 |     +0.0% |       0 |       0 |             0 |       319
+      270 |     +0.0% |       0 |       0 |             0 |       309
+      280 |     +0.0% |       0 |       0 |             0 |       299
+      290 |     +0.0% |       0 |       0 |             0 |       289
+      300 |     +0.0% |       0 |       0 |             0 |       279
+      310 |     +0.0% |       0 |       0 |             0 |       269
+      320 |     +0.0% |       0 |       0 |             0 |       259
+      330 |     +0.0% |       0 |       0 |             0 |       249
+      340 |     +0.0% |       0 |       0 |             0 |       239
+      350 |     +0.0% |       0 |       0 |             0 |       229
+      360 |     +0.0% |       0 |       0 |             0 |       219
+      370 |     +0.4% |       1 |       1 |             1 |       209
+      380 |     +0.4% |       1 |       1 |             1 |       199
+      390 |     +0.4% |       1 |       1 |             1 |       189
+      400 |     +0.4% |       1 |       1 |             1 |       179
+      410 |     +0.4% |       1 |       1 |             1 |       169
+      420 |     +0.4% |       1 |       1 |             1 |       159
+      430 |     +0.4% |       1 |       1 |             1 |       149
+      440 |     +1.1% |       2 |       3 |             3 |       139
+      450 |     +1.1% |       2 |       3 |             3 |       129
+      460 |     +1.1% |       2 |       3 |             3 |       119
+      470 |     +1.1% |       2 |       3 |             3 |       109
+      480 |     +1.4% |       2 |       4 |             4 |        99
+      490 |     +1.4% |       2 |       4 |             4 |        89
+      500 |     +1.4% |       2 |       4 |             4 |        79
+      510 |     +1.4% |       2 |       4 |             4 |        69
+      520 |     +1.4% |       2 |       4 |             4 |        59
+      530 |     +1.4% |       2 |       4 |             4 |        49
+      540 |     +1.4% |       4 |       5 |             6 |        39
+      550 |     +1.4% |       4 |       5 |             6 |        29
+      560 |     +1.4% |       4 |       5 |             6 |        19
+      570 |     +1.4% |       4 |       5 |             6 |         9
+    final |     +1.4% |       4 |       5 |             6 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 6 slew violations.
+[INFO RSZ-0036] Found 5 capacitance violations.
+[INFO RSZ-0039] Resized 4 instances.
+[INFO RSZ-0038] Inserted 5 buffers in 6 nets.
+[WARNING RSZ-0020] found 2 floating nets.
+ VGND
+ VPWR
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement       1828.1 u
+average displacement        2.1 u
+max displacement           19.1 u
+original HPWL            8474.5 u
+legalized HPWL           9764.5 u
+delta HPWL                   15 %
+
+[INFO DPL-0020] Mirrored 181 instances
+[INFO DPL-0021] HPWL before            9764.5 u
+[INFO DPL-0022] HPWL after             9433.8 u
+[INFO DPL-0023] HPWL delta               -3.4 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 232 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                92     345.33
+  Tap cell                                216     270.26
+  Timing Repair Buffer                     58     601.83
+  Inverter                                 11      41.29
+  Sequential cell                          62    1318.76
+  Multi-Input combinational cell          425    3864.96
+  Total                                   864    6442.43
+Writing OpenROAD database to '/home/relyf/Apsisdig/runs/clean6/32-openroad-repairdesignpostgpl/mul_serial.odb'…
+Writing netlist to '/home/relyf/Apsisdig/runs/clean6/32-openroad-repairdesignpostgpl/mul_serial.nl.v'…
+Writing powered netlist to '/home/relyf/Apsisdig/runs/clean6/32-openroad-repairdesignpostgpl/mul_serial.pnl.v'…
+Writing layout to '/home/relyf/Apsisdig/runs/clean6/32-openroad-repairdesignpostgpl/mul_serial.def'…
+Writing timing constraints to '/home/relyf/Apsisdig/runs/clean6/32-openroad-repairdesignpostgpl/mul_serial.sdc'…

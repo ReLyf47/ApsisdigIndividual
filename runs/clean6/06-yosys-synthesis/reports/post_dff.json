@@ -1,0 +1,63 @@
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/relyf/Apsisdig/runs/clean6/tmp/c44ae2ef7b2b43e1b2a6ce19996b14c7.lib ",
+   "modules": {
+      "\\mul_serial": {
+         "num_wires":         565,
+         "num_wire_bits":     645,
+         "num_pub_wires":     10,
+         "num_pub_wire_bits": 90,
+         "num_ports":         7,
+         "num_port_bits":     54,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         617,
+         "num_submodules":       0,
+         "area":              1318.764800,
+         "sequential_area":    1318.764800,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 123,
+            "$_AND_": 58,
+            "$_MUX_": 153,
+            "$_NAND_": 35,
+            "$_NOR_": 16,
+            "$_NOT_": 16,
+            "$_ORNOT_": 15,
+            "$_OR_": 42,
+            "$_XNOR_": 22,
+            "$_XOR_": 75,
+            "sky130_fd_sc_hd__dfxtp_2": 62
+         }
+      }
+   },
+      "design": {
+         "num_wires":         565,
+         "num_wire_bits":     645,
+         "num_pub_wires":     10,
+         "num_pub_wire_bits": 90,
+         "num_ports":         7,
+         "num_port_bits":     54,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         617,
+         "num_submodules":       0,
+         "area":              1318.764800,
+         "sequential_area":    1318.764800,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 123,
+            "$_AND_": 58,
+            "$_MUX_": 153,
+            "$_NAND_": 35,
+            "$_NOR_": 16,
+            "$_NOT_": 16,
+            "$_ORNOT_": 15,
+            "$_OR_": 42,
+            "$_XNOR_": 22,
+            "$_XOR_": 75,
+            "sky130_fd_sc_hd__dfxtp_2": 62
+         }
+      }
+}
+

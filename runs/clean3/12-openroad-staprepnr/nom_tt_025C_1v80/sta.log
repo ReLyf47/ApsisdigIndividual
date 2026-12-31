@@ -1,0 +1,2 @@
++ define_corners nom_tt_025C_1v80
+Error: corner.tcl, 36 invalid command name "define_corners"

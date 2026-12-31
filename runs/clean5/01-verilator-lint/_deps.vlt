@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/relyf/Apsisdig/runs/clean5/tmp/9f9e1b9303ca4085b8e7d2fb9b52d2b8.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/relyf/Apsisdig/runs/clean5/tmp/9f9e1b9303ca4085b8e7d2fb9b52d2b8.bb.v"

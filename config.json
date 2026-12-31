@@ -1,0 +1,14 @@
+{
+    "DESIGN_NAME": "mul_serial",
+    "VERILOG_FILES": [
+        "dir::mul_serial.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 81.38,
+    "PNR_SDC_FILE": "dir::asic.sdc",
+    "SIGNOFF_SDC_FILE": "dir::asic.sdc",
+    "FP_CORE_UTIL": 32,
+    "RUN_KLAYOUT_DRC": true,
+    "RUN_MAGIC_DRC": true,
+    "RUN_LVS": true
+}

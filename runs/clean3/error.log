@@ -1,0 +1,21 @@
+Subprocess had a non-zero exit.
+Subprocess had a non-zero exit.
+Subprocess had a non-zero exit.
+Last 2 line(s):
++ define_corners nom_tt_025C_1v80
+Error: corner.tcl, 36 invalid command name "define_corners"
+
+Last 2 line(s):
++ define_corners nom_ss_100C_1v60
+Error: corner.tcl, 36 invalid command name "define_corners"
+
+Last 2 line(s):
++ define_corners nom_ff_n40C_1v95
+Error: corner.tcl, 36 invalid command name "define_corners"
+
+Full log file: 'runs/clean3/12-openroad-staprepnr/nom_ss_100C_1v60/sta.log'
+Full log file: 'runs/clean3/12-openroad-staprepnr/nom_tt_025C_1v80/sta.log'
+Full log file: 'runs/clean3/12-openroad-staprepnr/nom_ff_n40C_1v95/sta.log'
+Failed STA for the nom_ss_100C_1v60 timing corner:
+Failed STA for the nom_tt_025C_1v80 timing corner:
+Failed STA for the nom_ff_n40C_1v95 timing corner:
